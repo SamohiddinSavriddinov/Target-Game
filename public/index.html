@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nishonni ur</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Nishonni ur</h1>
+
+    <section class="start">
+      <label for="playerName" class="name">Ismingiz</label>
+      <input
+        id="playerName"
+        type="text"
+        placeholder="Ismingizni kiriting"
+      />
+      <button id="startBtn" type="button">Boshlash</button>
+    </section>
+
+    <section class="time">
+      <div class="stat">Vaqt: <span id="timeElement">30</span></div>
+      <div class="stat">Ochko: <span id="scoreElement">0</span></div>
+    </section>
+
+
+    <section class="game-layout">
+      <div
+        id="gameBoard"
+        class="game-board"
+        aria-label="Oyin maydoni"
+      >
+        <button
+          id="target"
+          class="target"
+          type="button"
+          aria-label="Nishon"
+        ></button>
+      </div>
+
+      <aside class="leaderboard-box">
+        <h2>Top 10</h2>
+        <ol id="leaderboard" class="leaderboard"></ol>
+      </aside>
+    </section>
+  </main>
+
+  <script src="./game.js"></script>
+</body>
+</html>
